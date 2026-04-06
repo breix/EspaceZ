@@ -8,13 +8,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VOIDRUN",
+  title: "EspaceZ",
   description: "Neon space shooter",
-  manifest: "/manifest.json",
+  manifest: "/EspaceZ/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "VOIDRUN",
+    title: "EspaceZ",
   },
 };
 
@@ -36,7 +36,7 @@ export default function RootLayout({
     <html lang="en" className={`${geistMono.variable} dark`}>
       <head>
         <meta name="apple-mobile-web-app-capable" content="yes" />
-        <link rel="apple-touch-icon" href="/icon-192.png" />
+        <link rel="apple-touch-icon" href="/EspaceZ/icon-192.png" />
       </head>
       <body className="bg-[#050510] overflow-hidden fixed inset-0">
         {children}

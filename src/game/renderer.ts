@@ -745,7 +745,7 @@ function drawMenu(ctx: CanvasRenderingContext2D, w: number, h: number, time: num
   neon(ctx, PLAYER.COLOR, 20 * pulse);
   ctx.font = '700 42px "Geist Mono", monospace';
   ctx.textAlign = 'center';
-  ctx.fillText('VOIDRUN', w / 2, h * 0.35);
+  ctx.fillText('EspaceZ', w / 2, h * 0.35);
 
   neon(ctx, OBSTACLE.COLOR, 6);
   ctx.font = '400 12px "Geist Mono", monospace';
